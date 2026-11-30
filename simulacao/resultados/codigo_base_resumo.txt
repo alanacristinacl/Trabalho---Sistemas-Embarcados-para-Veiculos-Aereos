@@ -1,0 +1,1 @@
+pulsos com motores armados: 27992 | pulsos fora de 1000-2100 us: 4 (menor: 351 us)
