@@ -15,7 +15,9 @@
 //are 100% certain of what you are doing.
 ///////////////////////////////////////////////////////////////////////////////////////
 //Trabalho - Sistemas Embarcados para Veiculos Aereos (EESC/USP)
-//Alana Cristina Curvelo de Lucena - NUSP 15572452
+//Grupo: Alana Cristina Curvelo de Lucena - NUSP 15572452
+//       Maria Eduarda Silviano Brandao Marreco - NUSP 15476152
+//       Nathan Saraiva Rocha - NUSP 15481610
 //Alteracoes em relacao ao codigo base marcadas com [ALTERACAO n] e explicadas no README.md
 ///////////////////////////////////////////////////////////////////////////////////////
 

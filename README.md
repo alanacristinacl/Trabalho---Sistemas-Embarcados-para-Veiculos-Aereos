@@ -1,6 +1,10 @@
 # Trabalho – Sistemas Embarcados para Veículos Aéreos
 
-**Aluna:** Alana Cristina Curvelo de Lucena – NUSP 15572452
+**Grupo:**
+- Alana Cristina Curvelo de Lucena – NUSP 15572452
+- Maria Eduarda Silviano Brandao Marreco – NUSP 15476152
+- Nathan Saraiva Rocha – NUSP 15481610
+
 **Repositório base:** [arthurUsp/Trabalho---Sistemas-Embarcados-para-Veiculos-Aereos](https://github.com/arthurUsp/Trabalho---Sistemas-Embarcados-para-Veiculos-Aereos)
 
 Este fork contém o controlador de voo YMFC-AL (quadricóptero com Arduino Uno + MPU-6050) com **10 alterações** que corrigem falhas do código base ou deixam o drone mais seguro. Cada alteração está marcada no código com `[ALTERACAO n]` e explicada abaixo. Todos os sketches foram compilados, e as mudanças do controlador de voo foram testadas num simulador que roda o código no PC.
