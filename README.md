@@ -49,13 +49,13 @@ Para armar: acelerador baixo e yaw à esquerda, depois yaw no centro. Para desar
 
 ### Resultado da compilação
 
-Arduino Uno (ATmega328P), core Arduino AVR 1.8.6, avr-gcc 7.3.0, com `-Wall -Wextra`:
+Arduino Uno (ATmega328P), core Arduino AVR 1.8.6, avr-gcc 7.3.0, com `-Wall -Wextra`. O flight controller modificado também foi compilado no Arduino IDE 2.3.6, com o mesmo resultado (12 680 bytes de flash e 522 bytes de RAM):
 
 | Sketch | Flash (base → modificado) | RAM (base → modificado) | Avisos |
 |---|---|---|---|
-| YMFC-AL_setup | 20 526 → 20 492 bytes (63%) | 534 → 534 bytes (26%) | 0 |
-| YMFC-AL_esc_calibrate | 13 692 → 13 692 bytes (42%) | 1 127 → 1 135 bytes (55%) | 0 |
-| YMFC-AL_Flight_controller | 13 946 → 14 252 bytes (44%) | 691 → 718 bytes (35%) | 0 |
+| YMFC-AL_setup | 19 890 → 19 856 bytes (61%) | 515 → 515 bytes (25%) | 0 |
+| YMFC-AL_esc_calibrate | 13 042 → 13 042 bytes (40%) | 1 106 → 1 114 bytes (54%) | 0 |
+| YMFC-AL_Flight_controller | 12 374 → 12 680 bytes (39%) | 495 → 522 bytes (25%) | 0 |
 
 (Limites do Uno: 32 256 bytes de flash e 2 048 bytes de RAM.)
 
