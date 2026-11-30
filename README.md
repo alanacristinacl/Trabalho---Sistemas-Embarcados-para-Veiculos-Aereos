@@ -49,7 +49,7 @@ Para armar: acelerador baixo e yaw à esquerda, depois yaw no centro. Para desar
 
 ### Resultado da compilação
 
-Arduino Uno (ATmega328P), core Arduino AVR 1.8.6, avr-gcc 7.3.0, com `-Wall -Wextra`. O flight controller modificado também foi compilado no Arduino IDE 2.3.6, com o mesmo resultado (12 680 bytes de flash e 522 bytes de RAM):
+Arduino Uno (ATmega328P), core Arduino AVR 1.8.6, avr-gcc 7.3.0, com `-Wall -Wextra`. Os três sketches modificados também foram compilados no Arduino IDE 2.3.6 (placa Arduino Uno), sem erros e com exatamente os mesmos tamanhos:
 
 | Sketch | Flash (base → modificado) | RAM (base → modificado) | Avisos |
 |---|---|---|---|
